@@ -79,7 +79,6 @@
 
     <p>
         this a fuction to return result.
-        <!-- <?=   $fillterByAuthor($booksWithDetails, "Philic K. Karim"); ?> -->
     </p>
 
 </body>
